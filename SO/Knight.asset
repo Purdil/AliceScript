@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 856bf8dd99c61c54b9c11afb81e19a39, type: 3}
+  m_Name: Knight
+  m_EditorClassIdentifier: 
+  talkList:
+  - "\uACF5\uC8FC\uB2D8:0:0"
+  - "\uC9C0\uAE08 \uB2F9\uC7A5 \uC774\uACF3\uC744 \uB5A0\uB098\uC2ED\uC1FC.:0:0"
+  - "\uADF8\uB7EC\uC9C0 \uC54A\uC73C\uC2E0\uB2E4\uBA74:1:0"
+  - "\uC800\uB294 \uAC80\uC744 \uB4E4\uACA0\uC2B5\uB2C8\uB2E4.:2:0"
+  portraitList:
+  - {fileID: -3337310330079574673, guid: 30a5c52fe949dcb45afe3bb6828e6b5d, type: 3}
+  - {fileID: -7015060918335051223, guid: c4baa12f8cd903f4bb41e0ecdf910846, type: 3}
+  - {fileID: 15629368718144254, guid: 4309890ee8bcf714a8d74705e14f5c32, type: 3}
